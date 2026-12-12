@@ -1,6 +1,6 @@
 # Academic webpage
 
-Source content lives in Markdown (`index.md`, `latex.md`, `lect/.../index.md`, `recit/.../index.md`).
+Source content lives in Markdown (`index.md`, `latex.md`, `lect/.../index.md`, `recit/.../index.md`, `qe2/index.md`).
 The published HTML is generated from those sources so the design stays consistent.
 
 ## Build

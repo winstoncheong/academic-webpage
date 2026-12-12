@@ -9,6 +9,7 @@ Edit Markdown, not generated HTML:
 - `latex.md`
 - `lect/*/index.md`
 - `recit/*/index.md`
+- `qe2/index.md`
 
 ## Build
 Regenerate HTML after editing Markdown or `assets/site.css` changes that affect markup structure:

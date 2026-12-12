@@ -20,6 +20,7 @@ def find_sources() -> list[Path]:
             sources.append(p)
     sources.extend(sorted((ROOT / "lect").rglob("index.md")))
     sources.extend(sorted((ROOT / "recit").rglob("index.md")))
+    sources.extend(sorted((ROOT / "qe2").rglob("index.md")))
     return sources
 
 

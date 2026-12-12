@@ -14,6 +14,10 @@
 
 # Education
 * Masters in Mathematics, Kansas State University (2020)
+  * Advisor: Gabriel Kerr through the qualifying exams, then Rina Anno after admission to candidacy (TODO confirm exact dates and whether this was a formal co-advising arrangement)
+  * Research group: M-Center (Mirror Symmetry and Tropical Geometry)
+  * PhD studies (not completed; TODO confirm years): thesis project on $A_\infty$-comodules
+  * QE II: Tropical geometry (major), Symplectic geometry (minor) — [materials](./qe2/)
 * Bachelors of Science in Mathematics, Rowan University (2016)
 * Bachelors of Science in Computer Science, Rowan University (2016)
 
@@ -38,6 +42,12 @@
 * Langlands program
 * Physical Mathematics and the foundations of quantum field theory
 * Using machine learning / data science to discover new mathematics
+* Completing my Kansas State thesis project on $A_\infty$-comodules using agentic methods
+
+## During PhD (Kansas State)
+* $A_\infty$-coalgebras and comodules, as analogues of $A_\infty$-algebras and modules
+* The homotopy lemma for comodules in the strict and formal co-* settings (TODO confirm current status of the question)
+* Thesis draft: TODO publish draft PDF (from the `phd-thesis` repo) and link it here
 
 ## During Undergrad
 * Ramanujan-style number theory (e.g. partition function, mock theta functions / mock modular forms)
